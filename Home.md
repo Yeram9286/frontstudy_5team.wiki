@@ -23,4 +23,4 @@
 [예람](https://github.com/Yeram9286/frontstudy_5team/wiki/예람) <br>
 [소영](https://github.com/Yeram9286/frontstudy_5team/wiki/소영) <br>
 [혜연](https://github.com/Yeram9286/frontstudy_5team/wiki/혜연) <br>
-
+[예림](https://github.com/Yeram9286/frontstudy_5team/wiki/예림)
