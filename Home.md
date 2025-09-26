@@ -20,7 +20,7 @@
 ---
 
 ## 📝 개인 노트
-[예람](https://github.com/Yeram9286/frontstudy_5team.wiki.git)
-[소영](https://github.com/Yeram9286/frontstudy_5team.wiki.git)
-
+<p> [예람](https://github.com/Yeram9286/frontstudy_5team.wiki.git)
+<p> [소영](https://github.com/Yeram9286/frontstudy_5team.wiki.git)
+<p> [혜연](https://github.com/Yeram9286/frontstudy_5team.wiki.git)
 
