@@ -30,6 +30,10 @@
 <img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/f4fc35a7-d47f-490e-9d08-541331b2c1f4" />
 
 
+- 5주차
+코드 리뷰, API 연동 모듈 설계 원리 이해,회원가입 및 인증(Auth) 로직 구조 분석
+<img src="https://github.com/user-attachments/assets/3c327ec7-c8b0-4477-9313-564f81f84cef" width="400" height="300" />
+
 
 ---
 
