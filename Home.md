@@ -39,6 +39,14 @@
 <img src="https://github.com/user-attachments/assets/3c327ec7-c8b0-4477-9313-564f81f84cef" width="400" height="300" />
 
 
+- 6주차
+
+코드 리뷰 및 질의 응답
+
+<img src="https://github.com/user-attachments/assets/972ee1df-5c07-4a43-8878-5261f2559832" width="400" height="300" />
+
+
+
 ---
 
 ## 📝 개인 노트
