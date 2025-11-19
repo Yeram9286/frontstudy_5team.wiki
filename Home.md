@@ -25,12 +25,15 @@
 - 3주차 
 시험주간
 
+---
+
 - 4주차 
 
 첫 모임, 깃 허브 명령어 및 코드 구조 공부 
 
 <img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/f4fc35a7-d47f-490e-9d08-541331b2c1f4" />
 
+---
 
 - 5주차
 
@@ -38,6 +41,7 @@
 
 <img src="https://github.com/user-attachments/assets/3c327ec7-c8b0-4477-9313-564f81f84cef" width="400" height="300" />
 
+---
 
 - 6주차
 
