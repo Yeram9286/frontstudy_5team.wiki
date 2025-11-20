@@ -49,6 +49,13 @@
 
 <img src="https://github.com/user-attachments/assets/972ee1df-5c07-4a43-8878-5261f2559832" width="400" height="300" />
 
+---
+
+- 7주차 
+
+코드 리뷰 및 HTTP 메서드, 데이터 전송방식에 대해 알아보기 
+
+<img src="https://github.com/user-attachments/assets/2bf4dbdd-3b16-4c6a-a304-4dd87db2f0b5" width="400" height="300" />
 
 
 ---
