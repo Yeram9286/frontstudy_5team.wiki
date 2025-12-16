@@ -57,10 +57,26 @@
 
 <img src="https://github.com/user-attachments/assets/2bf4dbdd-3b16-4c6a-a304-4dd87db2f0b5" width="400" height="300" />
 
+---
+
+- 8주차
+
+연동할때의 주의사항, axios를 이용한 연동 방식에 대해 알아보기 
+
+<img src="https://github.com/user-attachments/assets/3624b18b-a44a-4c83-9803-4b3728f712ca" width="400" height="300" />
+
+---
+
+- 9주차 
+
+백엔드와 연동실습
+
+<img src="https://github.com/user-attachments/assets/05dd7d19-86db-4f7e-a2c1-016b8620c2db" width="400" height="300" />
 
 ---
 
 ## 📝 개인 노트
+
 [예람](https://github.com/Yeram9286/frontstudy_5team/wiki/예람) <br>
 [소영](https://github.com/Yeram9286/frontstudy_5team/wiki/소영) <br>
 [혜연](https://github.com/Yeram9286/frontstudy_5team/wiki/혜연) <br>
